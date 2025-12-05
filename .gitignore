@@ -1,0 +1,7 @@
+bin/
+*.exe
+*.obj
+*.o
+# Editor files
+.vscode/
+*.swp
